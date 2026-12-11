@@ -32,4 +32,4 @@ Use this if submitting **what has actually been generated**, not the full six-sh
 
 ## Honest status
 
-Verified generated with FLUX: six keyframes + one motion shot + one character reference. Verified not generated: remaining five motion shots + final edit + audio + title. Full six-shot version remains in `PRODUCTION_PACK.md`.
+Verified in this repo: four unique keyframes + one motion shot + one character reference. `PRODUCTION_PACK.md` retains the full six-shot target, but not all six keyframes or videos are complete. Verified not generated: remaining motion shots + final edit + audio + title.
