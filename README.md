@@ -10,6 +10,7 @@ Proyecto independiente para el hackathon de Encode Club × Black Forest Labs.
 ## Contenido
 
 - `SUBMISSION.md` — campos completos del formulario final y perfil del proyecto.
+- `PRODUCTION_PACK.md` — guion shot-by-shot, prompts FLUX de imagen/vídeo, inputs y checklist de envío.
 - Próximos archivos esperados: `assets/` (keyframes FLUX), `video/` (demo), `notes/` (workflow reproducible).
 
 ## Regla del concurso
